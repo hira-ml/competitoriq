@@ -1,0 +1,85 @@
+{
+  "success": true,
+  "competitor_url": "https://notion.so",
+  "scraped_meta": {
+    "pages_scraped": 1,
+    "title": "The AI workspace that works for you. | Notion",
+    "social_links": {
+      "instagram": "https://www.instagram.com/notionhq/",
+      "twitter": "https://twitter.com/NotionHQ",
+      "linkedin": "https://www.linkedin.com/company/notionhq/",
+      "facebook": "https://www.facebook.com/NotionHQ/",
+      "youtube": "https://www.youtube.com/channel/UCoSvlWS5XcwaSzIcbuJ-Ysg"
+    },
+    "emails_found": [],
+    "ctas_found": [
+      "Design",
+      "Startups",
+      "Request a demo",
+      "Get Notion free",
+      "Get Notion free",
+      "Request a demo"
+    ]
+  },
+  "analysis": {
+    "competitor_name": "Notion",
+    "tagline": "The AI workspace that works for you",
+    "one_liner": "Notion is an AI-powered workspace that helps teams automate busywork, search across all apps, and get more done faster",
+    "founded_guess": "Unknown",
+    "target_audience": "Remote teams, startups, small businesses, and enterprises",
+    "company_size_guess": "Enterprise",
+    "core_features": [
+      "Custom Agents that automate repetitive work",
+      "AI-powered search across all apps",
+      "Automated meeting notes and reporting",
+      "Centralized knowledge base and project management",
+      "Integrations with various tools and apps"
+    ],
+    "unique_strengths": [
+      "AI-powered automation capabilities",
+      "All-in-one workspace with multiple features",
+      "Strong focus on customization and flexibility"
+    ],
+    "critical_weaknesses": [
+      "Steep learning curve due to numerous features",
+      "Pricing may be high for small teams or individuals",
+      "Limited customer support options"
+    ],
+    "pricing_model": "Freemium / Subscription",
+    "pricing_insight": "Notion offers a free tier with limited features, and various paid plans with increasing features and support",
+    "free_tier": true,
+    "messaging_tone": "Professional",
+    "primary_emotion": "Trust",
+    "top_seo_keywords": [
+      "AI workspace",
+      "Custom Agents",
+      "Automate busywork",
+      "Team productivity",
+      "All-in-one workspace"
+    ],
+    "social_presence": "Strong",
+    "opportunities_for_you": [
+      "Targeting small teams or individuals with a more affordable pricing plan",
+      "Offering more specialized features for specific industries or use cases",
+      "Providing more comprehensive customer support options"
+    ],
+    "threats_to_watch": [
+      "Notion's strong brand recognition and large customer base",
+      "Their continuous innovation and expansion of features"
+    ],
+    "battle_card": {
+      "use_us_when": "You need a more affordable and user-friendly workspace solution",
+      "they_win_when": "You require a highly customized and automated workspace with advanced AI features",
+      "your_killer_argument": "Our solution is more intuitive and cost-effective, making it perfect for small teams and individuals",
+      "avoid_comparing": "Advanced AI features and customization options"
+    },
+    "overall_threat_level": "High",
+    "threat_score": 85,
+    "executive_summary": "Notion is a strong competitor in the workspace market, offering a robust set of features and a strong brand presence. However, their pricing and complexity may be barriers for some customers. We can capitalize on these weaknesses by offering a more affordable and user-friendly solution, while also targeting specific industries or use cases. It's essential to monitor Notion's innovation and expansion, as they continue to evolve and improve their offerings.",
+    "recommended_actions": [
+      "Conduct a thorough analysis of Notion's pricing and features to identify areas for differentiation",
+      "Develop a targeted marketing campaign to reach small teams and individuals",
+      "Enhance our customer support options to provide a more comprehensive and personalized experience"
+    ]
+  }
+}

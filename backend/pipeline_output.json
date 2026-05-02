@@ -1,0 +1,109 @@
+{
+  "success": true,
+  "competitor_url": "https://notion.so",
+  "generated_at": "2026-05-01T08:40:03.982559",
+  "pages_analyzed": 5,
+  "pages_list": [
+    "homepage",
+    "product",
+    "customers",
+    "blog",
+    "team"
+  ],
+  "scraped_meta": {
+    "title": "The AI workspace that works for you. | Notion",
+    "social_links": {
+      "instagram": "https://www.instagram.com/notionhq/",
+      "twitter": "https://twitter.com/NotionHQ",
+      "linkedin": "https://www.linkedin.com/company/notionhq/",
+      "facebook": "https://www.facebook.com/NotionHQ/",
+      "youtube": "https://www.youtube.com/channel/UCoSvlWS5XcwaSzIcbuJ-Ysg"
+    },
+    "emails_found": [],
+    "ctas_found": [
+      "Design",
+      "Startups",
+      "Request a demo",
+      "Get Notion free",
+      "Get Notion free",
+      "Request a demo"
+    ]
+  },
+  "analysis": {
+    "competitor_name": "Notion",
+    "tagline": "The AI workspace that works for you",
+    "one_liner": "Notion is an AI-powered workspace that helps teams streamline workflows, consolidate tools, and bring everyone's knowledge into one connected workspace",
+    "founded_guess": "Unknown",
+    "target_audience": "Remote teams, startups, small businesses, and enterprises across various industries, including technology, ecommerce, and professional services",
+    "company_size_guess": "Mid-size to Enterprise",
+    "core_features": [
+      "AI-powered search",
+      "Custom Agents",
+      "Automated workflows",
+      "Knowledge Base",
+      "Project management"
+    ],
+    "unique_strengths": [
+      "AI-driven automation",
+      "All-in-one workspace",
+      "Customizable and flexible"
+    ],
+    "critical_weaknesses": [
+      "Steep learning curve",
+      "Dependence on AI technology",
+      "Limited integration with other tools"
+    ],
+    "pricing_model": "Freemium",
+    "pricing_insight": "Notion offers a free plan with limited features, and paid plans with additional features and support",
+    "free_tier": true,
+    "messaging_tone": "Professional",
+    "primary_emotion": "Trust",
+    "top_seo_keywords": [
+      "AI workspace",
+      "productivity tool",
+      "remote teams",
+      "workflow automation",
+      "knowledge management"
+    ],
+    "social_presence": "Strong",
+    "opportunities_for_you": [
+      "Targeting smaller teams and startups",
+      "Focusing on specific industries or use cases",
+      "Developing more user-friendly and intuitive interfaces"
+    ],
+    "threats_to_watch": [
+      "Notion's expanding feature set and AI capabilities",
+      "Increasing competition in the productivity and workflow automation space"
+    ],
+    "battle_card": {
+      "use_us_when": "You need a more user-friendly and intuitive interface, or a more specialized solution for a specific industry or use case",
+      "they_win_when": "You need a comprehensive, all-in-one workspace with advanced AI-powered automation",
+      "your_killer_argument": "Our solution is more tailored to your specific needs and provides a more seamless user experience",
+      "avoid_comparing": "Avoid comparing features and pricing directly, as Notion's AI capabilities and all-in-one approach may be perceived as more comprehensive"
+    },
+    "overall_threat_level": "High",
+    "threat_score": 85,
+    "executive_summary": "Notion is a significant competitor in the productivity and workflow automation space, with a strong AI-powered workspace and comprehensive feature set. To compete, we should focus on developing more user-friendly and intuitive interfaces, targeting specific industries or use cases, and highlighting our unique strengths and advantages. We must also be prepared to address the potential threats posed by Notion's expanding feature set and AI capabilities, and develop effective counter-strategies to maintain our competitive edge.",
+    "recommended_actions": [
+      "Conduct a thorough analysis of Notion's feature set and AI capabilities to identify areas for differentiation and improvement \u2014 do this week",
+      "Develop a targeted marketing campaign to highlight our unique strengths and advantages, and appeal to specific industries or use cases \u2014 do this month",
+      "Invest in research and development to enhance our user interface and user experience, and explore opportunities for AI-powered automation and workflow optimization \u2014 do next quarter"
+    ]
+  },
+  "confidence": {
+    "confidence_score": 65,
+    "confidence_level": "Medium",
+    "reasons": [
+      "Good heading structure found",
+      "CTAs detected \u2014 messaging analyzed",
+      "Social media presence confirmed",
+      "AI analysis completed successfully",
+      "Battle card generated"
+    ],
+    "warnings": [
+      "Little body text \u2014 site may use JavaScript rendering",
+      "Only homepage scraped \u2014 pricing/features pages not found"
+    ]
+  },
+  "changes": null
+}
